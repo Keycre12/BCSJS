@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BASIC CS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Conditional Statements</h1>
+
+    <p class="choose-label">Choose a program:</p>
+    <select id="programSelect" onchange="showInput()">
+      <option value="if">Age Checker (if)</option>
+      <option value="ifelse">Even/Odd Checker (if-else)</option>
+      <option value="nested">Score Checker (nested if-else)</option>
+    </select>
+
+    <div id="inputSection"></div>
+
+    <button onclick="runProgram()">Check</button>
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
